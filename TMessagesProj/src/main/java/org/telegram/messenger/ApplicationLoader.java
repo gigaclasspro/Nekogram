@@ -53,6 +53,7 @@ import tw.nekomimi.nekogram.FirebaseFix;
 import tw.nekomimi.nekogram.NekoConfig;
 import tw.nekomimi.nekogram.helpers.AnalyticsHelper;
 import tw.nekomimi.nekogram.helpers.ComponentsHelper;
+import tw.nekomimi.nekogram.smartmonitor.SmartMonitorService;
 
 public class ApplicationLoader extends Application {
 
@@ -282,6 +283,7 @@ public class ApplicationLoader extends Application {
             ContactsController.getInstance(a).checkAppAccount();
             DownloadController.getInstance(a);
         }
+        SmartMonitorService.getInstance();
         BillingController.getInstance().startConnection();
     }
 

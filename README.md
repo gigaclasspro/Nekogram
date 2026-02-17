@@ -1,6 +1,8 @@
-# 🐾 Nekogram
+# 🐾 Nekogram Plus
 [![Crowdin](https://badges.crowdin.net/e/a094217ac83905ae1625526d59bba8dc/localized.svg)](https://neko.crowdin.com/nekogram)  
-Nekogram is a third-party Telegram client with not many but useful modifications.
+**Nekogram Plus** — Enhanced Telegram client with useful modifications and **Smart Monitoring** capabilities.
+
+Nekogram is a third-party Telegram client with not many but useful modifications. This Plus version includes advanced monitoring features for selective chat, channel, and group monitoring with intelligent rule processing.
 
 - Website: https://nekogram.app
 - Telegram channel: https://t.me/nekoupdates
